@@ -630,13 +630,13 @@ ul{padding:0;list-style:none}
 <script>
 {
   // Link del formulario de inscripción: pegarlo acá cuando esté. Mientras esté vacío, los botones llevan al Instagram del evento.
-  const INSCRIPCION = "";
+  const INSCRIPCION = "https://docs.google.com/forms/d/e/1FAIpQLSdeTma5Du97NhqMrftn1ZqOWYDa-UX5zGwXelrNdhiKwPKjVQ/viewform";
   const IG = "https://www.instagram.com/beachfest2026/";
   const root = document.documentElement;
   root.classList.add("js");
 
   for (const b of document.querySelectorAll("[data-inscripcion]")) {
-    if (INSCRIPCION) { b.href = INSCRIPCION; }
+    if (INSCRIPCION) { b.href = INSCRIPCION; b.target = "_blank"; b.rel = "noopener"; }
     else { b.href = IG; b.textContent = "Inscripciones muy pronto"; b.classList.add("pronto"); }
   }
 
