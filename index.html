@@ -88,13 +88,13 @@ ul{padding:0;list-style:none}
 <header class="top">
 <a class="marca" href="#inicio" aria-label="Las Garzas Beach Fest, volver arriba"><img src="logos/beachfest-blanco.png" alt="" width="958" height="538"></a>
 <nav class="nav" aria-label="Secciones">
-<a href="#evento">El evento</a><a href="#programa">Programa</a><a href="#participa">Participá</a><a href="#riders">Riders</a><a href="#info">Info</a><a href="#recap">2026</a><a href="#sponsors">Sponsors</a>
+<a href="#evento">El evento</a><a href="#programa">Programa</a><a href="#participa">Participá</a><a href="#riders">Riders</a><a href="#info">Info</a><a href="#recap">Ediciones</a><a href="#sponsors">Sponsors</a>
 </nav>
 <a class="btn top-cta" href="#participa">Inscribite</a>
 <button class="menu-btn" type="button" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
 </header>
 <nav class="panel" id="panel" aria-label="Menú">
-<a href="#evento">El evento <span>→</span></a><a href="#programa">Programa del día <span>→</span></a><a href="#participa">Participá <span>→</span></a><a href="#riders">Info para riders <span>→</span></a><a href="#info">Info para invitados <span>→</span></a><a href="#recap">Lo que dejó 2026 <span>→</span></a><a href="#sponsors">Sponsors <span>→</span></a>
+<a href="#evento">El evento <span>→</span></a><a href="#programa">Programa del día <span>→</span></a><a href="#participa">Participá <span>→</span></a><a href="#riders">Info para riders <span>→</span></a><a href="#info">Info para invitados <span>→</span></a><a href="#recap">Ediciones anteriores <span>→</span></a><a href="#sponsors">Sponsors <span>→</span></a>
 </nav>
 
 <!-- ---------- Portada ---------- -->
@@ -186,6 +186,18 @@ ul{padding:0;list-style:none}
 </div>
 </section>
 
+<!-- ---------- Franja de fotos ---------- -->
+<style>
+.franja{overflow:hidden;background:#fff;padding:0 0 8px}
+.franja-track{display:flex;gap:10px;width:max-content;animation:desliza 70s linear infinite}
+.franja img{height:220px;width:auto;border-radius:4px;object-fit:cover}
+.franja:hover .franja-track{animation-play-state:paused}
+@keyframes desliza{to{transform:translateX(-50%)}}
+@media(min-width:900px){.franja img{height:300px}.franja-track{gap:14px}}
+@media(prefers-reduced-motion:reduce){.franja{overflow-x:auto}}
+</style>
+<div class="franja" aria-label="Fotos de ediciones anteriores"><div class="franja-track"><img src="img/k25_spray-900.webp" alt="Rider de kite cortando una ola" loading="lazy" width="900" height="600"><img src="img/k25_gente-900.webp" alt="Gente disfrutando en el parador" loading="lazy" width="900" height="600"><img src="img/k25_aire-900.webp" alt="Rider de kite en el aire" loading="lazy" width="900" height="615"><img src="img/k25_sunset-900.webp" alt="Surfista al atardecer junto a la casilla de guardavidas" loading="lazy" width="625" height="900"><img src="img/k25_kites-900.webp" alt="Kites de colores sobre el mar de Las Garzas" loading="lazy" width="900" height="600"><img src="img/k25_salto-900.webp" alt="Rider de kite saltando" loading="lazy" width="600" height="900"><img src="img/k25_sunsetgente-900.webp" alt="Amigas charlando en el parador al atardecer" loading="lazy" width="600" height="900"><img src="img/k25_bigair-900.webp" alt="Rider de kite en un salto largo sobre el mar" loading="lazy" width="900" height="499"><img src="img/k25_dron-900.webp" alt="Vista aérea de los kites frente a la playa" loading="lazy" width="616" height="900"><img src="img/k25_spray-900.webp" alt="" aria-hidden="true" loading="lazy" width="900" height="600"><img src="img/k25_gente-900.webp" alt="" aria-hidden="true" loading="lazy" width="900" height="600"><img src="img/k25_aire-900.webp" alt="" aria-hidden="true" loading="lazy" width="900" height="615"><img src="img/k25_sunset-900.webp" alt="" aria-hidden="true" loading="lazy" width="625" height="900"><img src="img/k25_kites-900.webp" alt="" aria-hidden="true" loading="lazy" width="900" height="600"><img src="img/k25_salto-900.webp" alt="" aria-hidden="true" loading="lazy" width="600" height="900"><img src="img/k25_sunsetgente-900.webp" alt="" aria-hidden="true" loading="lazy" width="600" height="900"><img src="img/k25_bigair-900.webp" alt="" aria-hidden="true" loading="lazy" width="900" height="499"><img src="img/k25_dron-900.webp" alt="" aria-hidden="true" loading="lazy" width="616" height="900"></div></div>
+
 <!-- ---------- Programa ---------- -->
 <style>
 .linea-dia{position:relative;margin:40px 0 0;padding:0;list-style:none;display:grid;gap:0}
@@ -215,7 +227,7 @@ ul{padding:0;list-style:none}
 <li class="momento reveal" style="--d:1"><div><p class="cuando">12:30 a 13:30</p><h3>Clases gratuitas de kite</h3><p>Iniciación para niños y adultos.</p></div><img src="img/clases-600.webp" alt="Chico aprendiendo kite con la barra en la clase" loading="lazy" width="600" height="900"></li>
 <li class="momento reveal" style="--d:2"><div><p class="cuando">14:30</p><h3>Briefing oficial</h3><p>Reglas del día y seguridad en el agua.</p></div><img src="img/briefing-720.webp" alt="Oliver y el equipo en el briefing del Beach Fest" loading="lazy" width="720" height="480"></li>
 <li class="momento reveal" style="--d:3"><div><p class="cuando">15:00 a 18:00</p><h3>Free ride · Ventana oficial</h3><p>Navegación libre y los mejores riders en acción.</p></div><img src="img/competencia-600.webp" alt="Rider de kite levantando agua en la competencia" loading="lazy" width="600" height="900"></li>
-<li class="momento reveal" style="--d:4"><div><p class="cuando">Desde 18:00</p><h3>Clubhouse sunset</h3><p>Bandas en vivo, DJs y comida con el atardecer.</p></div><img src="img/musica-600.webp" alt="DJ tocando en el parador" loading="lazy" width="600" height="400"></li>
+<li class="momento reveal" style="--d:4"><div><p class="cuando">Desde 18:00</p><h3>Clubhouse sunset</h3><p>Bandas en vivo, DJs y comida con el atardecer.</p></div><img src="img/k25_dj-900.webp" alt="DJ tocando en el parador al atardecer" loading="lazy" width="600" height="900" style="object-position:50% 30%"></li>
 <li class="momento reveal" style="--d:5"><div><p class="cuando">18:00 a 20:00</p><h3>Premiación y cierre</h3><p>Entrega de premios y fiesta de cierre.</p></div><img src="img/atardecer-600.webp" alt="Riders y equipo reunidos en el parador al atardecer" loading="lazy" width="600" height="900"></li>
 </ol>
 <p class="nota-surf reveal">Si hay olas, surf a la mañana para los que llegan temprano.</p>
@@ -442,6 +454,11 @@ ul{padding:0;list-style:none}
 .galeria{position:relative;margin-top:40px}
 .gal-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;outline:none}
 .gal-track::-webkit-scrollbar{display:none}
+.gal-track[hidden]{display:none}
+.tabs{display:flex;gap:8px;margin-bottom:22px;flex-wrap:wrap}
+.tabs button{min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:500 14px/1 Rutan,Arial,sans-serif;cursor:pointer;transition:background-color .25s,color .25s,border-color .25s}
+.tabs button[aria-selected="true"]{background:#fff;color:var(--oceano);border-color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--teal-claro);outline-offset:3px}
 .gal-track figure{flex:0 0 76%;margin:0;scroll-snap-align:start}
 .gal-track img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 .gal-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px}
@@ -456,11 +473,12 @@ ul{padding:0;list-style:none}
 <section class="band oscuro" id="recap">
 <div class="wrap">
 <div class="recap-top">
-<div><p class="kicker reveal">Lo que dejó 2026</p><h2 class="h2 reveal" style="--d:1">Así se vivió la 2ª edición.</h2></div>
-<div class="numeros reveal" style="--d:2"><p>60<span>Competidores</span></p><p>200<span>Personas en la playa</span></p></div>
+<div><p class="kicker reveal">Ediciones anteriores</p><h2 class="h2 reveal" style="--d:1">Así se vivieron las dos primeras.</h2></div>
+<div class="numeros reveal" style="--d:2"><p>60<span>Competidores en 2026</span></p><p>200<span>Personas en la playa</span></p></div>
 </div>
 <div class="galeria reveal" style="--d:1">
-<div class="gal-track" tabindex="0" aria-label="Fotos del Beach Fest 2026">
+<div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-ed="2026">2026 · 2ª edición</button><button type="button" role="tab" aria-selected="false" data-ed="2025">2025 · 1ª edición</button></div>
+<div class="gal-track" data-ed="2026" tabindex="0" aria-label="Fotos del Beach Fest 2026">
 <figure><img src="img/g_parador-720.webp" alt="Parador lleno de público frente a la playa" loading="lazy" width="720" height="480"></figure>
 <figure><img src="img/g_ola-720.webp" alt="Rider de kite saltando sobre la ola" loading="lazy" width="720" height="1079"></figure>
 <figure><img src="img/g_riders-720.webp" alt="Riders festejando en la playa" loading="lazy" width="720" height="480"></figure>
@@ -470,6 +488,20 @@ ul{padding:0;list-style:none}
 <figure><img src="img/g_grupo-720.webp" alt="Foto grupal de riders y público en el parador" loading="lazy" width="720" height="480"></figure>
 <figure><img src="img/g_pizzas-720.webp" alt="Pizzas recién hechas en el parador" loading="lazy" width="720" height="1080"></figure>
 <figure><img src="img/g_sonrisa-720.webp" alt="Rider sonriendo en la playa" loading="lazy" width="720" height="480"></figure>
+</div>
+<div class="gal-track" data-ed="2025" tabindex="0" aria-label="Fotos del Beach Fest 2025" hidden>
+<figure><img src="img/k25_bigair-900.webp" alt="Rider de kite en un salto largo" loading="lazy"></figure>
+<figure><img src="img/k25_gente-900.webp" alt="Gente relajada en el parador" loading="lazy"></figure>
+<figure><img src="img/k25_salto-900.webp" alt="Rider de kite saltando con la tabla" loading="lazy"></figure>
+<figure><img src="img/k25_riders-900.webp" alt="Tres riders navegando frente a la orilla" loading="lazy"></figure>
+<figure><img src="img/k25_dj-900.webp" alt="DJ tocando en el parador" loading="lazy"></figure>
+<figure><img src="img/k25_vuelo-900.webp" alt="Rider de kite volando entre kites de colores" loading="lazy"></figure>
+<figure><img src="img/k25_sunsetgente-900.webp" alt="Amigas en el parador al atardecer" loading="lazy"></figure>
+<figure><img src="img/k25_spray-900.webp" alt="Rider de kite cortando una ola" loading="lazy"></figure>
+<figure><img src="img/k25_dron-900.webp" alt="Vista aérea de la playa con kites en el agua" loading="lazy"></figure>
+<figure><img src="img/k25_aire-900.webp" alt="Rider de kite en pleno salto" loading="lazy"></figure>
+<figure><img src="img/k25_kites-900.webp" alt="Kites de colores sobre el horizonte" loading="lazy"></figure>
+<figure><img src="img/k25_sunset-900.webp" alt="Surfista al atardecer" loading="lazy"></figure>
 </div>
 <div class="gal-nav"><p style="font-size:14px;color:rgba(255,255,255,.7)">Deslizá para ver más</p><div><button type="button" class="prev" aria-label="Foto anterior">←</button><button type="button" class="next" aria-label="Foto siguiente">→</button></div></div>
 </div>
@@ -634,11 +666,16 @@ ul{padding:0;list-style:none}
     faltan.hidden = false;
   }
 
-  const track = document.querySelector(".gal-track");
-  const mover = (dir) => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: "smooth" });
+  const tracks = [...document.querySelectorAll(".gal-track")];
+  const activo = () => tracks.find((t) => !t.hidden);
+  const mover = (dir) => { const t = activo(); t.scrollBy({ left: dir * t.clientWidth * 0.8, behavior: "smooth" }); };
+  for (const b of document.querySelectorAll(".tabs button")) b.addEventListener("click", () => {
+    for (const o of document.querySelectorAll(".tabs button")) o.setAttribute("aria-selected", String(o === b));
+    for (const t of tracks) { t.hidden = t.dataset.ed !== b.dataset.ed; if (!t.hidden) t.scrollLeft = 0; }
+  });
   document.querySelector(".gal-nav .prev").addEventListener("click", () => mover(-1));
   document.querySelector(".gal-nav .next").addEventListener("click", () => mover(1));
-  track.addEventListener("keydown", (ev) => {
+  for (const track of tracks) track.addEventListener("keydown", (ev) => {
     if (ev.key === "ArrowRight") { ev.preventDefault(); mover(1); }
     if (ev.key === "ArrowLeft") { ev.preventDefault(); mover(-1); }
   });
