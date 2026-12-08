@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Las Garzas Beach Fest 2027</title>
+<meta name="claude:search" content="Landing del Las Garzas Beach Fest 2027, una fiesta de deportes de agua en la playa de Las Garzas, Rocha. Muestra el programa del día, cómo participar, información para invitados, lo que dejó la edición 2026 y una sección para sponsors. Fotos a sangre del evento, en tonos océano y teal.">
+<meta name="description" content="Las Garzas Beach Fest 2027 · 3ª edición. Viernes 8 de enero, de mediodía al atardecer, en la playa de Las Garzas, a 15 minutos de José Ignacio. Kite, wing y foil, surf, música y comida.">
+<meta property="og:title" content="Las Garzas Beach Fest 2027">
+<meta property="og:description" content="El día más vivo del verano en Las Garzas. Viernes 8 de enero.">
+<meta property="og:image" content="https://beachfest2027.com/img/og.jpg">
+<meta property="og:url" content="https://beachfest2027.com/">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://beachfest2027.com/">
+<meta name="theme-color" content="#07222c">
+<link rel="preload" href="fonts/rutan-light.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/rutan-medium.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* VOICE: un día de verano en la playa: aire, luz y acción, nunca frío ni inalcanzable.
+   IDEA: la página recorre el día del evento, de la mañana clara al atardecer sobre el mar.
+   PICTURE: fotos reales del Beach Fest y de Las Garzas, a sangre; el kite en el aire abre.
+   COLOUR y TYPE: design system de Las Garzas: océano, teal y niebla; Rutan como única tipografía.
+   LAYOUT: una columna en el celu con botón fijo de inscripción; dos columnas desde 900px. */
+@font-face{font-family:Rutan;src:url(fonts/rutan-light.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:Rutan;src:url(fonts/rutan-regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Rutan;src:url(fonts/rutan-medium.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:Rutan;src:url(fonts/rutan-bold.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:light;--teal:#008aa3;--teal-hondo:#007a91;--teal-claro:#5cc6d6;--oceano:#07222c;--oceano-2:#0c3a48;--niebla:#eef6f8;--tinta:#2f3537;--gris:#57595b;--linea:rgba(0,122,145,.2);--ease:cubic-bezier(.2,.7,.2,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:400 16px/1.55 Rutan,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+.band{padding:72px 20px}
+.wrap{max-width:1180px;margin:0 auto}
+.oscuro{background:var(--oceano);color:#fff}
+.niebla{background:var(--niebla)}
+.kicker{display:flex;align-items:center;gap:12px;font-weight:500;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-hondo)}
+.kicker::before{content:"";width:32px;height:2px;background:currentColor;flex:none}
+.oscuro .kicker,.hero .kicker{color:var(--teal-claro)}
+.h2{font-weight:300;font-size:clamp(32px,8.4vw,60px);line-height:1.06;letter-spacing:-.015em;margin-top:18px;text-wrap:balance}
+.lead{font-size:18px;line-height:1.5;margin-top:18px;color:var(--gris);max-width:36em}
+.oscuro .lead{color:rgba(255,255,255,.82)}
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;border:1.5px solid var(--teal-hondo);background:var(--teal-hondo);color:#fff;font:500 16px/1 Rutan,Arial,sans-serif;letter-spacing:.02em;text-decoration:none;cursor:pointer;transition:transform .25s var(--ease),background-color .25s,border-color .25s,box-shadow .25s}
+.btn:hover{background:#00a3bd;border-color:#00a3bd;transform:translateY(-2px);box-shadow:0 10px 24px -10px rgba(0,138,163,.7)}
+.btn:active{transform:scale(.97);box-shadow:none}
+.btn:focus-visible,.gal-nav button:focus-visible,summary:focus-visible,.menu-btn:focus-visible{outline:3px solid var(--teal-claro);outline-offset:3px}
+.btn.claro{background:transparent;border-color:rgba(255,255,255,.7);color:#fff}
+.btn.claro:hover{background:#fff;border-color:#fff;color:var(--oceano);box-shadow:none}
+.btn.linea{background:transparent;color:var(--teal-hondo)}
+.btn.linea:hover{background:var(--teal-hondo);color:#fff}
+.btn .flecha{transition:transform .25s var(--ease)}
+.btn:hover .flecha{transform:translateX(3px)}
+.pend{display:inline-block;margin-top:14px;padding:5px 12px;border:1.5px dashed #e0892b;border-radius:8px;font-size:13px;line-height:1.35;color:#9a4f00;background:#fff7ee}
+.pend{display:none!important}
+.oscuro .pend{color:#ffd2a1;background:rgba(224,137,43,.12)}
+.sticker{display:inline-block;font-weight:700;color:#fff;background:var(--teal);border:4px solid #fff;padding:4px 18px 7px;transform:rotate(-3deg);box-shadow:6px 6px 0 rgba(0,0,0,.25);line-height:1}
+.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease);transition-delay:calc(var(--d,0)*90ms)}
+.js .reveal.in{opacity:1;transform:none}
+@media(min-width:900px){.band{padding:120px max(5vw,40px)}.lead{font-size:20px}.kicker{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
+
+/* ---------- Encabezado ---------- */
+.top{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px;padding:0 16px 0 20px;color:#fff;transition:background-color .35s,box-shadow .35s}
+.pasado .top{background:rgba(7,34,44,.94);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.top .marca{display:flex;align-items:center;opacity:0;transition:opacity .35s}
+.pasado .top .marca{opacity:1}
+.top .marca img{width:92px;height:auto}
+.nav{display:none}
+.nav a{font-size:14px;font-weight:500;text-decoration:none;padding:10px 4px;color:rgba(255,255,255,.85);transition:color .2s}
+.nav a:hover{color:var(--teal-claro)}
+.menu-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid rgba(255,255,255,.55);background:rgba(7,34,44,.35);color:#fff;font:500 14px/1 Rutan,Arial,sans-serif;cursor:pointer;transition:background-color .25s,border-color .25s}
+.menu-btn:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.menu-btn svg{width:18px;height:18px}
+.panel{position:fixed;inset:64px 0 auto;z-index:19;background:var(--oceano);padding:8px 20px 24px;display:grid;gap:2px;transform:translateY(-12px);opacity:0;visibility:hidden;transition:opacity .3s,transform .3s var(--ease),visibility .3s;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
+.panel.abierto{opacity:1;transform:none;visibility:visible}
+.panel a{display:flex;align-items:center;justify-content:space-between;min-height:52px;color:#fff;text-decoration:none;font-size:19px;font-weight:300;border-bottom:1px solid rgba(255,255,255,.1)}
+.panel a span{color:var(--teal-claro);font-size:15px}
+.top .btn{min-height:42px;padding:0 20px;font-size:14px}
+.top-cta{display:none}
+@media(min-width:960px){.top{padding:0 max(3vw,24px)}.nav{display:flex;gap:26px}.menu-btn,.panel{display:none}.top-cta{display:inline-flex}.top .marca img{width:104px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+<a class="marca" href="#inicio" aria-label="Las Garzas Beach Fest, volver arriba"><img src="logos/beachfest-blanco.png" alt="" width="958" height="538"></a>
+<nav class="nav" aria-label="Secciones">
+<a href="#evento">El evento</a><a href="#programa">Programa</a><a href="#participa">Participá</a><a href="#info">Info</a><a href="#recap">2026</a><a href="#sponsors">Sponsors</a>
+</nav>
+<a class="btn top-cta" href="#participa">Inscribite</a>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="panel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menú</button>
+</header>
+<nav class="panel" id="panel" aria-label="Menú">
+<a href="#evento">El evento <span>→</span></a><a href="#programa">Programa del día <span>→</span></a><a href="#participa">Participá <span>→</span></a><a href="#info">Info para invitados <span>→</span></a><a href="#recap">Lo que dejó 2026 <span>→</span></a><a href="#sponsors">Sponsors <span>→</span></a>
+</nav>
+
+<!-- ---------- Portada ---------- -->
+<style>
+.hero{position:relative;background:var(--oceano);color:#fff;overflow:hidden}
+.hero picture{position:relative;display:block;height:64vh;height:min(64svh,560px);min-height:380px}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero .velo{position:absolute;left:0;right:0;top:0;height:64vh;height:min(64svh,560px);min-height:380px;background:linear-gradient(180deg,rgba(7,34,44,.45) 0%,rgba(7,34,44,0) 16%,rgba(7,34,44,0) 52%,rgba(7,34,44,.85) 82%,#07222c 100%)}
+.hero-in{position:relative;width:100%;margin-top:-132px;padding:0 20px 48px}
+.hero h1{margin:22px 0 0;font-size:0}
+.hero h1 img{width:min(68vw,300px);height:auto}
+.hero h1 .sticker{font-size:clamp(34px,10vw,48px);margin:10px 0 0 26%}
+.tagline{font-weight:300;font-size:clamp(21px,5.6vw,30px);line-height:1.25;margin-top:22px;max-width:18em}
+.meta{display:grid;gap:12px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(255,255,255,.2)}
+.meta li{display:grid;grid-template-columns:76px 1fr;gap:12px;font-size:16px;align-items:baseline}
+.meta span{font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-claro)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.ctas .btn{flex:1 1 auto;padding:0 20px}
+.faltan{display:inline-flex;align-items:center;gap:8px;margin-top:22px;font-size:14px;color:rgba(255,255,255,.8)}
+.faltan::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--teal-claro);box-shadow:0 0 0 0 rgba(92,198,214,.6);animation:latido 2.4s infinite}
+.faltan[hidden]{display:none}
+@keyframes latido{70%{box-shadow:0 0 0 10px rgba(92,198,214,0)}100%{box-shadow:0 0 0 0 rgba(92,198,214,0)}}
+@media(min-width:900px){
+.hero{display:flex;align-items:center;min-height:100vh;min-height:100svh}
+.hero picture{position:absolute;top:0;bottom:0;left:34%;right:0;height:auto;min-height:0}
+.hero picture img{object-position:50% 45%}
+.hero .velo{inset:0;height:auto;min-height:0;background:linear-gradient(90deg,var(--oceano) 0%,var(--oceano) 34%,rgba(7,34,44,.75) 42%,rgba(7,34,44,.2) 55%,rgba(7,34,44,0) 66%),linear-gradient(0deg,rgba(7,34,44,.6) 0%,rgba(7,34,44,0) 26%)}
+.hero-in{max-width:1180px;margin:0 auto;padding:130px max(5vw,40px) 72px}
+.hero-in>*{max-width:560px}
+.hero h1 img{width:440px}
+.hero h1 .sticker{font-size:60px;margin-left:150px}
+.meta{grid-template-columns:repeat(3,auto);gap:28px;max-width:none}
+.meta li{grid-template-columns:1fr;gap:6px}
+.ctas .btn{flex:0 0 auto;padding:0 26px}
+}
+</style>
+<section class="hero" id="inicio">
+<picture>
+<source media="(max-width: 700px)" srcset="img/hero-m-800.webp">
+<img src="img/hero-1920.webp" srcset="img/hero-960.webp 960w, img/hero-1920.webp 1920w" sizes="100vw" alt="Rider de kite en el aire sobre el mar" fetchpriority="high" width="1920" height="1281">
+</picture>
+<div class="velo"></div>
+<div class="hero-in">
+<p class="kicker">Las Garzas · 3ª edición</p>
+<h1><img src="logos/beachfest-blanco.png" alt="Las Garzas Beach Fest" width="958" height="538"><span class="sticker">2027</span></h1>
+<p class="tagline">El día más vivo del verano en Las&nbsp;Garzas.</p>
+<ul class="meta">
+<li><span>Fecha</span>Viernes 8 de enero</li>
+<li><span>Horario</span>De mediodía al atardecer</li>
+<li><span>Lugar</span>Las Garzas, Rocha · a 15 min de José Ignacio</li>
+</ul>
+<div class="ctas"><a class="btn" href="#participa">Inscribite <span class="flecha" aria-hidden="true">→</span></a><a class="btn claro" href="#programa">Ver el programa</a></div>
+<p class="faltan" id="faltan" hidden></p>
+</div>
+<div id="fin-portada" style="position:absolute;bottom:0;height:1px;width:1px"></div>
+</section>
+
+<!-- ---------- El evento ---------- -->
+<style>
+.evento{display:grid;gap:40px}
+.ficha{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px;margin-top:32px;padding-top:28px;border-top:1px solid var(--linea)}
+.ficha dt{font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-hondo)}
+.ficha dd{margin:6px 0 0;font-weight:500;font-size:17px;line-height:1.3}
+.ficha dd small{display:block;margin-top:4px;font-weight:400;font-size:14px;line-height:1.4;color:var(--gris)}
+.fotos-evento{position:relative;padding-bottom:22%}
+.fotos-evento .f1{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.fotos-evento figure{position:absolute;right:-6px;bottom:0;width:52%;margin:0;border:5px solid #fff;border-radius:6px;box-shadow:0 18px 40px -18px rgba(7,34,44,.5);background:#fff}
+.fotos-evento figure img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px}
+.fotos-evento figcaption{position:absolute;left:8px;bottom:8px;padding:4px 9px;background:rgba(7,34,44,.82);color:#fff;font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase}
+@media(min-width:900px){.evento{grid-template-columns:1fr 1fr;gap:72px;align-items:center}.fotos-evento figure{right:-28px;width:48%}}
+</style>
+<section class="band" id="evento">
+<div class="wrap evento">
+<div>
+<p class="kicker reveal">El evento</p>
+<h2 class="h2 reveal" style="--d:1">Una fiesta de deportes de agua en la playa, para toda la familia.</h2>
+<p class="lead reveal" style="--d:2">Se puede ver de cerca a los mejores riders y, al mismo tiempo, cualquiera puede probar, aprender y disfrutar.</p>
+<dl class="ficha reveal" style="--d:3">
+<div><dt>Fecha</dt><dd>Viernes 8 de enero de 2027<small>Según el viento, puede moverse un día.</small></dd></div>
+<div><dt>Horario</dt><dd>De mediodía al atardecer<small>Surf a la mañana, si hay olas.</small></dd></div>
+<div><dt>Lugar</dt><dd>Playa de Las Garzas, Rocha<small>Pasando el puente Garzón, a 15 min de José Ignacio.</small></dd></div>
+<div><dt>Disciplinas</dt><dd>Kite · Wing y foil · Surf<small>Competencia, navegación libre y clases.</small></dd></div>
+</dl>
+</div>
+<div class="fotos-evento reveal" style="--d:1">
+<img class="f1" src="img/publico-720.webp" srcset="img/publico-720.webp 720w, img/publico-1440.webp 1440w" sizes="(min-width:900px) 45vw, 92vw" alt="Público del Beach Fest 2026 mirando los kites desde el parador" loading="lazy" width="2000" height="1334">
+<figure><img src="img/dron-720.webp" alt="Vista aérea de Las Garzas, donde el campo llega hasta el mar" loading="lazy" width="720" height="539"><figcaption>Las Garzas desde el aire</figcaption></figure>
+</div>
+</div>
+</section>
+
+<!-- ---------- Programa ---------- -->
+<style>
+.linea-dia{position:relative;margin:40px 0 0;padding:0;list-style:none;display:grid;gap:0}
+.linea-dia::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;width:2px;background:linear-gradient(180deg,var(--teal),rgba(0,138,163,.25))}
+.momento{position:relative;display:grid;grid-template-columns:1fr 34%;gap:16px;padding:0 0 30px 36px;align-items:start}
+.momento::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:#fff;border:2px solid var(--teal)}
+.momento .cuando{font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-hondo)}
+.momento h3{font-weight:500;font-size:19px;line-height:1.25;margin:6px 0 0}
+.momento p{font-size:15px;line-height:1.45;color:var(--gris);margin-top:6px}
+.momento img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:4px}
+@media(min-width:900px){
+.linea-dia{grid-template-columns:repeat(5,1fr);gap:24px;margin-top:56px;padding-top:44px}
+.linea-dia::before{left:10%;right:10%;top:7px;bottom:auto;width:auto;height:2px;background:linear-gradient(90deg,var(--teal),rgba(0,138,163,.3))}
+.momento{grid-template-columns:1fr;padding:0;gap:18px}
+.momento::before{left:50%;top:-44px;margin-left:-8px}
+.momento img{order:-1;aspect-ratio:4/5}
+}
+</style>
+<section class="band niebla" id="programa">
+<div class="wrap">
+<p class="kicker reveal">Programa del día</p>
+<h2 class="h2 reveal" style="--d:1">Un día completo en la playa.</h2>
+<p class="pend reveal" style="--d:2">Pendiente: horarios de cada momento</p>
+<ol class="linea-dia">
+<li class="momento reveal"><div><p class="cuando">Mañana</p><h3>Surf</h3><p>Si hay olas, para los que llegan temprano.</p></div><img src="img/surf-600.webp" alt="Olas rompiendo en la playa de Las Garzas, vistas desde el dron" loading="lazy" width="600" height="801"></li>
+<li class="momento reveal" style="--d:1"><div><p class="cuando">Mediodía</p><h3>Check-in y clases</h3><p>Clases de kite para acompañantes, niños y adultos.</p></div><img src="img/clases-600.webp" alt="Chico aprendiendo kite con la barra en la clase" loading="lazy" width="600" height="900"></li>
+<li class="momento reveal" style="--d:2"><div><p class="cuando">Tarde</p><h3>Navegación y competencia</h3><p>Navegación libre y exhibiciones de los mejores riders.</p></div><img src="img/competencia-600.webp" alt="Rider de kite levantando agua en la competencia" loading="lazy" width="600" height="900"></li>
+<li class="momento reveal" style="--d:3"><div><p class="cuando">Atardecer</p><h3>Premios con el sunset</h3><p>Entrega de premios y cierre de fiesta.</p></div><img src="img/atardecer-600.webp" alt="Riders y equipo reunidos en el parador al atardecer" loading="lazy" width="600" height="900"></li>
+<li class="momento reveal" style="--d:4"><div><p class="cuando">Todo el día</p><h3>Música y comida</h3><p>DJs, bandas en vivo y comida.</p></div><img src="img/musica-600.webp" alt="DJ tocando en el parador" loading="lazy" width="600" height="400"></li>
+</ol>
+</div>
+</section>
+
+<!-- ---------- En el agua ---------- -->
+<style>
+.agua{position:relative;overflow:hidden;padding-top:0}
+.agua .foto-agua{max-width:none;width:calc(100% + 40px);margin:0 -20px;aspect-ratio:4/3;object-fit:cover;object-position:50% 70%}
+.agua .wrap{position:relative;margin-top:36px}
+.disciplinas{display:grid;gap:0;margin-top:32px;border-top:1px solid rgba(255,255,255,.18)}
+.disciplinas li{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.disciplinas b{font-weight:400;font-size:22px;line-height:1.2}
+.disciplinas span{font-size:15px;line-height:1.45;color:rgba(255,255,255,.75)}
+.compe{margin-top:56px}
+.compe h3{font-weight:300;font-size:clamp(26px,6.6vw,40px);line-height:1.12;margin-top:16px}
+.compe>p:not(.kicker):not(.pend){margin-top:14px;color:rgba(255,255,255,.8);max-width:34em}
+.premios{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.premios li{padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:999px;font-size:14px;font-weight:500;background:rgba(255,255,255,.06)}
+.premios li.mas{border-style:dashed;color:var(--teal-claro);border-color:var(--teal-claro)}
+@media(min-width:900px){
+.agua{padding-top:120px}
+.agua .foto-agua{position:absolute;inset:0 0 auto;width:100%;height:62%;margin:0;aspect-ratio:auto}
+.agua::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,34,44,0) 0%,rgba(7,34,44,0) 22%,rgba(7,34,44,.75) 44%,var(--oceano) 62%);z-index:1}
+.agua .wrap{z-index:2;margin-top:0;padding-top:26vh;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.compe{margin-top:0}
+}
+</style>
+<section class="band oscuro agua" id="agua">
+<img class="foto-agua" src="img/kites-960.webp" srcset="img/kites-960.webp 960w, img/kites-2000.webp 2000w" sizes="100vw" alt="Muchos kites navegando a la vez en el mar de Las Garzas" loading="lazy" width="2000" height="1123">
+<div class="wrap">
+<div>
+<p class="kicker reveal">En el agua</p>
+<h2 class="h2 reveal" style="--d:1">Un mismo mar, muchas formas de navegarlo.</h2>
+<ul class="disciplinas reveal" style="--d:2">
+<li><b>Kite</b><span>Big air, freestyle, kite surf y kite foil.</span></li>
+<li><b>Wing y foil</b><span>Wingfoil, parawing y todo lo que sea foil.</span></li>
+<li><b>Surf</b><span>A la mañana, si hay olas.</span></li>
+</ul>
+</div>
+<div class="compe">
+<p class="kicker reveal">La competencia</p>
+<h3 class="reveal" style="--d:1">Muchos premios, para muchos riders.</h3>
+<p class="reveal" style="--d:2">La competencia es simbólica: destaca a los más profesionales, pero el centro del día es la navegación libre.</p>
+<ul class="premios reveal" style="--d:3">
+<li>Salto más alto</li><li>Mejor truco del día</li><li>Mejor rider femenina</li><li>Rider más joven</li><li>Mejor debut</li><li class="mas">y más</li>
+</ul>
+<p class="pend reveal" style="--d:4">Pendiente: confirmar las categorías de premios</p>
+</div>
+</div>
+</section>
+
+<!-- ---------- Participá ---------- -->
+<style>
+.caminos{display:grid;gap:20px;margin-top:36px}
+.camino{display:flex;flex-direction:column;background:#fff;border:1px solid var(--linea);border-radius:6px;overflow:hidden}
+.camino img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.camino div{display:flex;flex-direction:column;gap:10px;padding:22px 22px 24px;flex:1}
+.camino h3{font-weight:500;font-size:22px;line-height:1.2}
+.camino p{font-size:15px;color:var(--gris);flex:1}
+.camino .btn{margin-top:8px;align-self:stretch}
+.btn.pronto{background:transparent;color:var(--teal-hondo)}
+.btn.pronto:hover{background:var(--teal-hondo);color:#fff}
+.fechas-insc{display:grid;gap:6px;margin-top:28px;padding:20px 22px;border-left:3px solid var(--teal);background:var(--niebla)}
+.fechas-insc b{font-weight:500}
+@media(min-width:900px){.caminos{grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}.camino img{aspect-ratio:4/3}.camino .btn{align-self:flex-start}}
+</style>
+<section class="band" id="participa">
+<div class="wrap">
+<p class="kicker reveal">Cómo participar</p>
+<h2 class="h2 reveal" style="--d:1">Elegí cómo vivirlo.</h2>
+<div class="caminos">
+<article class="camino reveal"><img src="img/competir-720.webp" srcset="img/competir-720.webp 720w, img/competir-1200.webp 1200w" sizes="(min-width:900px) 31vw, 92vw" alt="Rider de kite sobre una ola en Las Garzas" loading="lazy" width="720" height="576"><div><h3>Competir</h3><p>Hasta 80 riders, con cupo limitado para mantener el control en el agua.</p><a class="btn" data-inscripcion href="#participa">Inscribirme para competir</a></div></article>
+<article class="camino reveal" style="--d:1"><img src="img/aprender-720.webp" alt="Chica aprendiendo a manejar la barra del kite en la playa" loading="lazy" width="720" height="1080" style="object-position:50% 22%"><div><h3>Aprender</h3><p>Clases de iniciación al kite para acompañantes, niños y adultos.</p><a class="btn" data-inscripcion href="#participa">Quiero una clase</a></div></article>
+<article class="camino reveal" style="--d:2"><img src="img/mirar-720.webp" srcset="img/mirar-720.webp 720w, img/mirar-1200.webp 1200w" sizes="(min-width:900px) 31vw, 92vw" alt="Gente disfrutando el día en el parador de la playa" loading="lazy" width="720" height="480"><div><h3>Venir a ver</h3><p>Los mejores riders en el agua, música y comida, de mediodía al atardecer.</p><a class="btn" data-inscripcion href="#participa">Anotarme para ir</a></div></article>
+</div>
+<div class="fechas-insc reveal"><p><b>Inscripciones:</b> abren a mediados de diciembre, primero para los residentes de Las Garzas, y cierran el 3 de enero.</p></div>
+<p class="pend">Pendiente: link de inscripción y si tiene costo</p>
+</div>
+</section>
+
+<!-- ---------- Info para invitados ---------- -->
+<style>
+.info{display:grid;gap:36px;margin-top:36px}
+.llegar{background:#fff;border-radius:6px;overflow:hidden;border:1px solid var(--linea)}
+.llegar img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.llegar div{padding:22px}
+.llegar h3{font-weight:500;font-size:22px}
+.llegar p{margin-top:10px;color:var(--gris)}
+.llegar .btn{margin-top:18px}
+.faq{border-top:1px solid var(--linea)}
+.faq details{border-bottom:1px solid var(--linea)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:60px;padding:14px 0;font-weight:500;font-size:17px;line-height:1.3;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";flex:none;width:12px;height:12px;border-right:2px solid var(--teal-hondo);border-bottom:2px solid var(--teal-hondo);transform:rotate(45deg) translate(-3px,-3px);transition:transform .3s var(--ease)}
+.faq details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+.faq summary:hover{color:var(--teal-hondo)}
+.faq .resp{padding:0 0 20px;color:var(--gris);max-width:40em}
+.faq .resp .pend{margin-top:0}
+@media(min-width:900px){.info{grid-template-columns:5fr 6fr;gap:64px;align-items:start;margin-top:48px}}
+</style>
+<section class="band niebla" id="info">
+<div class="wrap">
+<p class="kicker reveal">Info para invitados</p>
+<h2 class="h2 reveal" style="--d:1">Todo para llegar y disfrutar el día.</h2>
+<div class="info">
+<div class="llegar reveal" id="como-llegar">
+<img src="img/costa-720.webp" srcset="img/costa-720.webp 720w, img/costa-1440.webp 1440w" sizes="(min-width:900px) 40vw, 92vw" alt="La costa de Las Garzas al atardecer, vista desde el dron" loading="lazy" width="720" height="539">
+<div>
+<h3>Cómo llegar</h3>
+<p>Las Garzas está en Rocha, pasando el puente Garzón, a 15 minutos de José Ignacio. El evento es en el parador, sobre la playa.</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Las+Garzas+Rocha+Uruguay">Abrir en Google Maps <span class="flecha" aria-hidden="true">→</span></a>
+<p class="pend">Pendiente: pin exacto del parador y plano de acceso</p>
+</div>
+</div>
+<div class="faq reveal" style="--d:1">
+<details open><summary>¿Y si no acompaña el clima?</summary><div class="resp"><p>La fecha oficial es el viernes 8 de enero. Según el viento, el evento puede pasar al jueves 7 o al sábado 9. La decisión se toma unos días antes y se avisa por WhatsApp y redes.</p></div></details>
+<details><summary>¿Pueden venir niños?</summary><div class="resp"><p>Sí. Es un evento para toda la familia y hay clases de iniciación al kite para niños.</p></div></details>
+<details hidden><summary>¿Cómo entro al barrio?</summary><div class="resp"><p class="pend">Pendiente: cómo es el acceso al barrio el día del evento</p></div></details>
+<details><summary>¿Hay comida y bebida?</summary><div class="resp"><p>Sí, hay comida y música todo el día.</p><p class="pend">Pendiente: si se vende en el lugar o está incluida</p></div></details>
+<details hidden><summary>¿Tiene costo?</summary><div class="resp"><p class="pend">Pendiente: costo para competir, para las clases y para el público</p></div></details>
+<details hidden><summary>¿Qué conviene llevar?</summary><div class="resp"><p class="pend">Pendiente: qué traer</p></div></details>
+<details hidden><summary>¿Hay estacionamiento?</summary><div class="resp"><p class="pend">Pendiente: estacionamiento</p></div></details>
+<details hidden><summary>¿Puedo ir con mi mascota?</summary><div class="resp"><p class="pend">Pendiente: mascotas</p></div></details>
+</div>
+</div>
+</div>
+</section>
+
+<!-- ---------- Lo que dejó 2026 ---------- -->
+<style>
+.recap-top{display:grid;gap:28px}
+.numeros{display:flex;gap:36px}
+.numeros p{font-weight:300;font-size:clamp(56px,16vw,96px);line-height:.95;color:#fff}
+.numeros span{display:block;margin-top:10px;font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-claro)}
+.galeria{position:relative;margin-top:40px}
+.gal-track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -20px;padding:0 20px;scroll-padding:0 20px;outline:none}
+.gal-track::-webkit-scrollbar{display:none}
+.gal-track figure{flex:0 0 76%;margin:0;scroll-snap-align:start}
+.gal-track img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
+.gal-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:22px}
+.gal-nav div{display:flex;gap:10px}
+.gal-nav button{width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.45);background:transparent;color:#fff;font-size:20px;cursor:pointer;transition:background-color .25s,border-color .25s,transform .25s var(--ease)}
+.gal-nav button:hover{background:#fff;color:var(--oceano);border-color:#fff}
+.gal-nav button:active{transform:scale(.94)}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.links .btn .play{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--teal-claro);color:var(--oceano);font-size:11px;margin-left:-12px}
+@media(min-width:900px){.recap-top{grid-template-columns:1fr auto;align-items:end}.gal-track{margin:0;padding:0;scroll-padding:0;gap:18px}.gal-track figure{flex-basis:calc((100% - 54px)/4)}}
+</style>
+<section class="band oscuro" id="recap">
+<div class="wrap">
+<div class="recap-top">
+<div><p class="kicker reveal">Lo que dejó 2026</p><h2 class="h2 reveal" style="--d:1">Así se vivió la 2ª edición.</h2></div>
+<div class="numeros reveal" style="--d:2"><p>60<span>Competidores</span></p><p>200<span>Personas en la playa</span></p></div>
+</div>
+<div class="galeria reveal" style="--d:1">
+<div class="gal-track" tabindex="0" aria-label="Fotos del Beach Fest 2026">
+<figure><img src="img/g_parador-720.webp" alt="Parador lleno de público frente a la playa" loading="lazy" width="720" height="480"></figure>
+<figure><img src="img/g_ola-720.webp" alt="Rider de kite saltando sobre la ola" loading="lazy" width="720" height="1079"></figure>
+<figure><img src="img/g_riders-720.webp" alt="Riders festejando en la playa" loading="lazy" width="720" height="480"></figure>
+<figure><img src="img/g_dj-720.webp" alt="DJ tocando en el parador" loading="lazy" width="720" height="1080"></figure>
+<figure><img src="img/g_equipos-720.webp" alt="Riders armando sus kites en la arena" loading="lazy" width="720" height="480"></figure>
+<figure><img src="img/g_salto-720.webp" alt="Rider de kite en pleno salto" loading="lazy" width="720" height="1080"></figure>
+<figure><img src="img/g_grupo-720.webp" alt="Foto grupal de riders y público en el parador" loading="lazy" width="720" height="480"></figure>
+<figure><img src="img/g_pizzas-720.webp" alt="Pizzas recién hechas en el parador" loading="lazy" width="720" height="1080"></figure>
+<figure><img src="img/g_sonrisa-720.webp" alt="Rider sonriendo en la playa" loading="lazy" width="720" height="480"></figure>
+</div>
+<div class="gal-nav"><p style="font-size:14px;color:rgba(255,255,255,.7)">Deslizá para ver más</p><div><button type="button" class="prev" aria-label="Foto anterior">←</button><button type="button" class="next" aria-label="Foto siguiente">→</button></div></div>
+</div>
+<div class="links reveal">
+<a class="btn claro" href="https://www.instagram.com/reel/DT0rU3jkb3F/"><span class="play" aria-hidden="true">▶</span>Ver el video de 2026</a>
+<a class="btn claro" href="https://www.instagram.com/beachfest2026/">@beachfest2026</a>
+</div>
+</div>
+</section>
+
+<!-- ---------- Sponsors ---------- -->
+<style>
+.sponsors{background:var(--teal-hondo);color:#fff}
+.sponsors .kicker{color:rgba(255,255,255,.85)}
+.sp-grid{display:grid;gap:36px}
+.sp-foto{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.ya{display:flex;align-items:center;gap:18px;margin-top:28px;padding:16px 20px;background:rgba(7,34,44,.28);border-radius:6px;width:fit-content}
+.ya p{font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.ya img{width:150px;height:auto}
+.sponsors .lead{color:rgba(255,255,255,.9)}
+.sp-lista{display:grid;gap:0;margin-top:24px;border-top:1px solid rgba(255,255,255,.25)}
+.sp-lista li{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.25);font-size:17px}
+.sponsors .sticker{font-size:17px;padding:8px 16px 10px;border-width:3px;margin-top:30px;background:var(--oceano)}
+.sp-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:28px}
+.sp-cta .btn{background:#fff;border-color:#fff;color:var(--oceano)}
+.sp-cta .btn:hover{background:var(--oceano);border-color:var(--oceano);color:#fff;box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
+.sp-cta p{font-size:15px;color:rgba(255,255,255,.9)}
+.sp-cta a.mail{color:#fff;font-weight:500}
+@media(min-width:900px){.sp-grid{grid-template-columns:1fr 1fr;gap:80px;align-items:center}.sp-foto{aspect-ratio:4/5}}
+</style>
+<section class="band sponsors" id="sponsors">
+<div class="wrap sp-grid">
+<div>
+<p class="kicker reveal">Sponsors</p>
+<h2 class="h2 reveal" style="--d:1">Sumá tu marca al Beach Fest.</h2>
+<div class="ya reveal" style="--d:2"><p>Ya se sumó</p><img src="logos/ikuma-blanco.png" alt="Ikuma" width="1150" height="285"></div>
+<p class="lead reveal" style="--d:2">Un día de acción real en el agua, en un escenario único y con un público que vive el deporte. Nova Haus produce todo el contenido: foto, video, dron y aftermovie.</p>
+<ul class="sp-lista reveal" style="--d:3"><li>De 200 a 300 personas en la playa</li><li>Contenido profesional para tu marca</li><li>Cupos limitados en cada nivel</li></ul>
+<div class="reveal" style="--d:3"><p class="sticker">Cierre de acuerdos: 23 de diciembre</p></div>
+<div class="sp-cta reveal" style="--d:4"><a class="btn" href="mailto:oli@nova-haus.com?subject=Sponsors%20Beach%20Fest%202027">Pedí el dossier <span class="flecha" aria-hidden="true">→</span></a><p>o escribile a Oliver: <a class="mail" href="mailto:oli@nova-haus.com">oli@nova-haus.com</a></p></div>
+</div>
+<img class="sp-foto reveal" style="--d:1" src="img/playa-720.webp" srcset="img/playa-720.webp 720w, img/playa-1440.webp 1440w" sizes="(min-width:900px) 45vw, 92vw" alt="La playa del Beach Fest 2026 con kites en el cielo y banderas en la arena" loading="lazy" width="720" height="540">
+</div>
+</section>
+
+<!-- ---------- Quiénes lo hacen ---------- -->
+<style>
+.equipo{background:linear-gradient(180deg,var(--oceano) 0%,#0b3442 100%)}
+.socios{display:grid;gap:16px;margin-top:36px}
+.socio{padding:24px;border:1px solid rgba(255,255,255,.16);border-radius:6px;background:rgba(255,255,255,.04)}
+.socio img{height:22px;width:auto}
+.socio p{margin-top:16px;color:rgba(255,255,255,.8);font-size:15px}
+.director{display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:center;margin-top:36px}
+.director img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid var(--teal-claro)}
+.director .rol{font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal-claro)}
+.director h3{font-weight:300;font-size:28px;line-height:1.1;margin-top:6px}
+.director p:last-child{font-size:15px;color:rgba(255,255,255,.8);margin-top:6px}
+.director a{color:var(--teal-claro)}
+.eq-foto{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;margin-top:36px}
+@media(min-width:900px){.eq-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}.socios{grid-template-columns:1fr 1fr}.eq-foto{margin-top:0;aspect-ratio:1/1;object-position:22% 50%}}
+</style>
+<section class="band oscuro equipo" id="organizan">
+<div class="wrap eq-grid">
+<div>
+<p class="kicker reveal">Quiénes lo hacen</p>
+<h2 class="h2 reveal" style="--d:1">Un equipo propio: Las&nbsp;Garzas + Nova&nbsp;Haus.</h2>
+<div class="socios">
+<div class="socio reveal" style="--d:2"><img src="logos/lasgarzas-blanco.svg" alt="Las Garzas" width="491" height="52"><p>Anfitrión del evento. Aporta el lugar, la operación, el parador, la hospitalidad y su comunidad.</p></div>
+<div class="socio reveal" style="--d:3"><img src="logos/novahaus-blanco.png" alt="Nova Haus" width="700" height="95"><p>Dirección, producción y creación de todo el contenido audiovisual y la difusión.</p></div>
+</div>
+<div class="director reveal" style="--d:2">
+<img src="img/oliver-320.webp" alt="Oliver Umpierre" loading="lazy" width="320" height="320">
+<div><p class="rol">Director del evento</p><h3>Oliver Umpierre</h3><p>Más de 20 años de trayectoria internacional en el kite · <a href="https://www.instagram.com/oli.flows/">@oli.flows</a></p></div>
+</div>
+</div>
+<img class="eq-foto reveal" style="--d:1" src="img/briefing-720.webp" srcset="img/briefing-720.webp 720w, img/briefing-1200.webp 1200w" sizes="(min-width:900px) 45vw, 92vw" alt="Oliver y el equipo en el briefing del Beach Fest 2026" loading="lazy" width="720" height="480">
+</div>
+</section>
+
+<!-- ---------- Cierre y pie ---------- -->
+<style>
+.cierre{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--oceano)}
+.cierre img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 50%}
+.cierre::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,34,44,.1) 0%,rgba(7,34,44,.25) 35%,rgba(7,34,44,.82) 72%,var(--oceano) 100%)}
+.cierre .kicker{color:#fff}
+.cierre .wrap{position:relative;z-index:1;width:100%}
+.cierre .h2{margin-top:14px}
+.cierre .btn{margin-top:26px}
+.pie{background:var(--oceano);color:rgba(255,255,255,.75);padding:40px 20px 120px;font-size:14px}
+.pie .wrap{display:grid;gap:24px}
+.pie-logos{display:flex;align-items:center;gap:22px}
+.pie-logos img:first-child{height:18px;width:auto}
+.pie-logos img:last-child{height:20px;width:auto}
+.pie-logos i{width:1px;height:24px;background:rgba(255,255,255,.3)}
+.pie-links{display:flex;flex-wrap:wrap;gap:8px 22px}
+.pie-links a{color:#fff;text-decoration:none;padding:8px 0}
+.pie-links a:hover{color:var(--teal-claro)}
+@media(min-width:900px){.cierre{min-height:86vh}.pie{padding:48px max(5vw,40px)}.pie .wrap{grid-template-columns:auto 1fr auto;align-items:center}.pie-links{justify-content:center}}
+</style>
+<section class="band cierre">
+<img src="img/cierre-720.webp" srcset="img/cierre-720.webp 720w, img/cierre-1600.webp 1600w" sizes="100vw" alt="La playa de Las Garzas con kites en el cielo y gente en la arena" loading="lazy" width="1600" height="1198">
+<div class="wrap">
+<p class="kicker reveal">Viernes 8 de enero · Las Garzas</p>
+<h2 class="h2 reveal" style="--d:1">Nos vemos en la playa.</h2>
+<div class="reveal" style="--d:2"><a class="btn" href="#participa">Inscribite <span class="flecha" aria-hidden="true">→</span></a></div>
+</div>
+</section>
+<footer class="pie">
+<div class="wrap">
+<div class="pie-logos"><img src="logos/lasgarzas-blanco.svg" alt="Las Garzas" width="491" height="52"><i></i><img src="logos/novahaus-blanco.png" alt="Nova Haus" width="700" height="95"></div>
+<nav class="pie-links" aria-label="Redes y sitios"><a href="https://www.instagram.com/beachfest2026/">@beachfest2026</a><a href="https://lasgarzas.uy">lasgarzas.uy</a><a href="https://nova-haus.com">nova-haus.com</a></nav>
+<p>Organizan Las Garzas y Nova Haus.</p>
+</div>
+</footer>
+
+<!-- ---------- Barra fija del celu ---------- -->
+<style>
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:18;display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(7,34,44,.95);box-shadow:0 -10px 30px -12px rgba(0,0,0,.5)}
+.barra .btn{flex:1;min-height:48px;padding:0 16px}
+.barra .btn.claro{flex:0 0 auto}
+@media(min-width:960px){.barra{display:none}}
+</style>
+<div class="barra" aria-label="Accesos rápidos"><a class="btn" href="#participa">Inscribite</a><a class="btn claro" href="#como-llegar">Cómo llegar</a></div>
+
+<script>
+{
+  // Link del formulario de inscripción: pegarlo acá cuando esté. Mientras esté vacío, los botones llevan al Instagram del evento.
+  const INSCRIPCION = "";
+  const IG = "https://www.instagram.com/beachfest2026/";
+  const root = document.documentElement;
+  root.classList.add("js");
+
+  for (const b of document.querySelectorAll("[data-inscripcion]")) {
+    if (INSCRIPCION) { b.href = INSCRIPCION; }
+    else { b.href = IG; b.textContent = "Inscripciones muy pronto"; b.classList.add("pronto"); }
+  }
+
+  const revelar = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) { e.target.classList.add("in"); revelar.unobserve(e.target); }
+  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+  for (const el of document.querySelectorAll(".reveal")) revelar.observe(el);
+
+  const marca = document.getElementById("fin-portada");
+  const portada = new IntersectionObserver(([e]) => {
+    document.body.classList.toggle("pasado", !e.isIntersecting && e.boundingClientRect.top < 80);
+  }, { rootMargin: "-80px 0px 0px 0px" });
+  portada.observe(marca);
+
+  const btnMenu = document.querySelector(".menu-btn"), panel = document.getElementById("panel");
+  const cerrar = () => { panel.classList.remove("abierto"); btnMenu.setAttribute("aria-expanded", "false"); };
+  btnMenu.addEventListener("click", () => {
+    const abrir = !panel.classList.contains("abierto");
+    panel.classList.toggle("abierto", abrir); btnMenu.setAttribute("aria-expanded", String(abrir));
+  });
+  for (const a of panel.querySelectorAll("a")) a.addEventListener("click", cerrar);
+
+  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  const dias = Math.round((new Date(2027, 0, 8) - hoy) / 864e5);
+  const faltan = document.getElementById("faltan");
+  if (dias >= 0) {
+    faltan.textContent = dias > 1 ? `Faltan ${dias} días` : dias === 1 ? "Falta 1 día" : "Es hoy";
+    faltan.hidden = false;
+  }
+
+  const track = document.querySelector(".gal-track");
+  const mover = (dir) => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: "smooth" });
+  document.querySelector(".gal-nav .prev").addEventListener("click", () => mover(-1));
+  document.querySelector(".gal-nav .next").addEventListener("click", () => mover(1));
+  track.addEventListener("keydown", (ev) => {
+    if (ev.key === "ArrowRight") { ev.preventDefault(); mover(1); }
+    if (ev.key === "ArrowLeft") { ev.preventDefault(); mover(-1); }
+  });
+}
+</script>
+</body>
+</html>
