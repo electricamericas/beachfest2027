@@ -8,7 +8,7 @@
 <meta name="description" content="Las Garzas Beach Fest 2027 · 3ª edición. Jueves 7 de enero, de 10 hs al atardecer, en la playa de Las Garzas, a 15 minutos de José Ignacio. Kite, wing y foil, surf, bandas en vivo, DJs y comida.">
 <meta property="og:title" content="Las Garzas Beach Fest 2027">
 <meta property="og:description" content="El día más vivo del verano en Las Garzas. Jueves 7 de enero.">
-<meta property="og:image" content="https://beachfest2027.com/img/og-kite-wing.jpg">
+<meta property="og:image" content="https://beachfest2027.com/img/og-kite-wing-7enero.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Beach Fest, 7 de enero: un rider de kite en el aire y uno de wing foil">
@@ -104,10 +104,15 @@ ul{padding:0;list-style:none}
 <!-- ---------- Portada ---------- -->
 <style>
 .hero{position:relative;background:var(--oceano);color:#fff;overflow:hidden}
-.hero picture{position:relative;display:block;height:64vh;height:min(64svh,560px);min-height:380px}
-.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
-.hero .velo{position:absolute;left:0;right:0;top:0;height:64vh;height:min(64svh,560px);min-height:380px;background:linear-gradient(180deg,rgba(7,34,44,.45) 0%,rgba(7,34,44,0) 16%,rgba(7,34,44,0) 52%,rgba(7,34,44,.85) 82%,#07222c 100%)}
-.hero-in{position:relative;width:100%;margin-top:-132px;padding:0 20px 48px}
+.duo{position:relative;background:#fff;height:66vh;height:min(66svh,560px);min-height:430px}
+.duo picture{position:absolute;inset:0}
+.duo img{position:absolute;left:0;width:100%;object-fit:cover}
+.d-kite{clip-path:polygon(0 0,100% 0,100% 40%,0 47%)}
+.d-kite img{top:0;height:47%;object-position:50% 34%}
+.d-wing{clip-path:polygon(0 calc(47% + 6px),100% calc(40% + 6px),100% 100%,0 100%)}
+.d-wing img{top:40%;height:60%;object-position:50% 12%;filter:saturate(1.05)}
+.hero .velo{position:absolute;left:0;right:0;top:0;height:66vh;height:min(66svh,560px);min-height:430px;background:linear-gradient(180deg,rgba(7,34,44,.4) 0%,rgba(7,34,44,0) 13%,rgba(7,34,44,0) 72%,rgba(7,34,44,.8) 90%,#07222c 100%)}
+.hero-in{position:relative;width:100%;margin-top:-64px;padding:0 20px 48px}
 .hero h1{margin:22px 0 0;font-size:0}
 .hero h1 img{width:min(68vw,300px);height:auto}
 .hero h1 .sticker{font-size:clamp(34px,10vw,48px);margin:10px 0 0 26%}
@@ -124,23 +129,29 @@ ul{padding:0;list-style:none}
 @keyframes latido{70%{box-shadow:0 0 0 10px rgba(92,198,214,0)}100%{box-shadow:0 0 0 0 rgba(92,198,214,0)}}
 @media(min-width:900px){
 .hero{display:flex;align-items:center;min-height:100vh;min-height:100svh}
-.hero picture{position:absolute;top:0;bottom:0;left:34%;right:0;height:auto;min-height:0}
-.hero picture img{object-position:50% 45%}
-.hero .velo{inset:0;height:auto;min-height:0;background:linear-gradient(90deg,var(--oceano) 0%,var(--oceano) 34%,rgba(7,34,44,.75) 42%,rgba(7,34,44,.2) 55%,rgba(7,34,44,0) 66%),linear-gradient(0deg,rgba(7,34,44,.6) 0%,rgba(7,34,44,0) 26%)}
-.hero-in{max-width:1180px;margin:0 auto;padding:130px max(5vw,40px) 72px}
+.duo{position:absolute;top:0;bottom:0;left:38%;right:0;height:auto;min-height:0}
+.duo img,.d-kite img,.d-wing img{top:0;height:100%}
+.d-kite{clip-path:polygon(0 0,63% 0,51% 100%,0 100%)}
+.d-kite img{width:63%;object-position:47% 50%}
+.d-wing{clip-path:polygon(calc(63% + 8px) 0,100% 0,100% 100%,calc(51% + 8px) 100%)}
+.d-wing img{left:51%;width:49%;object-position:45% 50%}
+.hero .velo{inset:0;height:auto;min-height:0;background:linear-gradient(90deg,var(--oceano) 0%,var(--oceano) 34%,var(--oceano) 38%,rgba(7,34,44,.4) 41%,rgba(7,34,44,0) 46%),linear-gradient(0deg,rgba(7,34,44,.6) 0%,rgba(7,34,44,0) 26%)}
+.hero-in{max-width:1180px;margin:0 auto;padding:96px max(5vw,40px) 40px}
 .hero-in>*{max-width:560px}
-.hero h1 img{width:440px}
-.hero h1 .sticker{font-size:60px;margin-left:150px}
-.meta{grid-template-columns:repeat(3,auto);gap:28px;max-width:none}
+.hero h1 img{width:min(30vw,400px)}
+.hero h1 .sticker{font-size:54px;margin-left:min(9vw,135px)}
+.hero-in>.tagline{max-width:min(33vw,460px)}
+.hero-in>.meta{grid-template-columns:repeat(2,1fr);gap:18px 24px;max-width:min(34vw,470px)}
+.meta li:last-child{grid-column:1/-1}
 .meta li{grid-template-columns:1fr;gap:6px;align-content:start}
 .ctas .btn{flex:0 0 auto;padding:0 26px}
 }
 </style>
 <section class="hero" id="inicio">
-<picture>
-<source media="(max-width: 700px)" srcset="img/hero-m-800.webp">
-<img src="img/hero-1920.webp" srcset="img/hero-960.webp 960w, img/hero-1920.webp 1920w" sizes="100vw" alt="Rider de kite en el aire sobre el mar" fetchpriority="high" width="1920" height="1281">
-</picture>
+<div class="duo">
+<picture class="d-kite"><source media="(max-width: 899px)" srcset="img/hero-960.webp"><img src="img/hero-1920.webp" alt="Rider de kite en el aire sobre el mar" fetchpriority="high" width="1920" height="1281"></picture>
+<picture class="d-wing"><source media="(max-width: 899px)" srcset="img/wing-azul-1100.webp"><img src="img/wing-azul-900.webp" alt="Rider de wing foil volando sobre el agua con un ala verde" fetchpriority="high" width="900" height="1158"></picture>
+</div>
 <div class="velo"></div>
 <div class="hero-in">
 <p class="kicker">Las Garzas · 3ª edición</p>
