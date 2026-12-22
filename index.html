@@ -114,6 +114,9 @@ ul{padding:0;list-style:none}
 .hero .velo{position:absolute;left:0;right:0;top:0;height:66vh;height:min(66svh,560px);min-height:430px;background:linear-gradient(180deg,rgba(7,34,44,.4) 0%,rgba(7,34,44,0) 13%,rgba(7,34,44,0) 72%,rgba(7,34,44,.8) 90%,#07222c 100%)}
 .hero-in{position:relative;width:100%;margin-top:-64px;padding:0 20px 48px}
 .hero h1{margin:22px 0 0;font-size:0}
+.hero-marcas{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:0 20px 28px;opacity:.9}
+.hero-marcas img{display:block;width:auto}
+.hero-marcas i{width:1px;height:22px;background:rgba(255,255,255,.4)}
 .hero h1 img{width:min(68vw,300px);height:auto}
 .hero h1 .sticker{font-size:clamp(34px,10vw,48px);margin:10px 0 0 26%}
 .tagline{font-weight:300;font-size:clamp(21px,5.6vw,30px);line-height:1.25;margin-top:22px;max-width:18em}
@@ -137,6 +140,7 @@ ul{padding:0;list-style:none}
 .d-wing img{left:51%;width:49%;object-position:45% 50%}
 .hero .velo{inset:0;height:auto;min-height:0;background:linear-gradient(90deg,var(--oceano) 0%,var(--oceano) 34%,var(--oceano) 38%,rgba(7,34,44,.4) 41%,rgba(7,34,44,0) 46%),linear-gradient(0deg,rgba(7,34,44,.6) 0%,rgba(7,34,44,0) 26%)}
 .hero-in{max-width:1180px;margin:0 auto;padding:96px max(5vw,40px) 40px}
+.hero-marcas{position:absolute;right:max(3vw,24px);bottom:22px;padding:10px 16px;gap:20px;background:rgba(7,34,44,.45);border-radius:6px;z-index:2}
 .hero-in>*{max-width:560px}
 .hero h1 img{width:min(30vw,400px)}
 .hero h1 .sticker{font-size:54px;margin-left:min(9vw,135px)}
@@ -165,6 +169,7 @@ ul{padding:0;list-style:none}
 <div class="ctas"><a class="btn" href="#participa">Inscribite <span class="flecha" aria-hidden="true">→</span></a><a class="btn claro" href="#programa">Ver el programa</a></div>
 <p class="faltan" id="faltan" hidden></p>
 </div>
+<div class="hero-marcas" aria-label="Presentan Las Garzas, Nova Haus e Ikuma. Colaboran Kite Club, Estrella Galicia y El Emigrante"><img src="logos/lasgarzas-blanco.svg" alt="" width="491" height="52" style="height:15px"><img src="logos/novahaus-blanco.png" alt="" width="700" height="95" style="height:14px"><img src="logos/ikuma-blanco.png" alt="" width="1150" height="285" style="height:19px"><i></i><img src="logos/kiteclub-blanco.png" alt="" width="597" height="600" style="height:30px"><img src="logos/estrella-galicia-blanco.png" alt="" width="350" height="276" style="height:32px"><img src="logos/emigrante-blanco.png" alt="" width="350" height="254" style="height:34px"></div>
 <div id="fin-portada" style="position:absolute;bottom:0;height:1px;width:1px"></div>
 </section>
 
@@ -540,7 +545,9 @@ ul{padding:0;list-style:none}
 .sp-foto{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
 .ya{margin-top:28px;padding:18px 22px 20px;background:rgba(7,34,44,.28);border-radius:6px;width:fit-content;max-width:100%}
 .marcas{display:flex;flex-wrap:wrap;align-items:center;gap:18px 30px;margin-top:14px}
-.marcas img{display:block;height:58px;width:auto}
+.marcas img{display:block;height:52px;width:auto}
+.marcas.pri{gap:16px 34px;padding-bottom:18px;border-bottom:1px solid rgba(255,255,255,.2)}
+.ya .sub{margin-top:16px}
 .ya p{font-weight:500;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.8)}
 
 .sponsors .lead{color:rgba(255,255,255,.9)}
@@ -559,7 +566,7 @@ ul{padding:0;list-style:none}
 <div>
 <p class="kicker reveal">Sponsors</p>
 <h2 class="h2 reveal" style="--d:1">Sumá tu marca al Beach Fest.</h2>
-<div class="ya reveal" style="--d:2"><p>Nos acompañan</p><ul class="marcas"><li><img src="logos/ikuma-blanco.png" alt="Ikuma" width="1150" height="285" style="height:30px"></li><li><img src="logos/kiteclub-blanco.png" alt="Kite Club" width="597" height="600"></li><li><img src="logos/estrella-galicia.svg" alt="Estrella Galicia" width="567" height="425"></li><li><img src="logos/emigrante.png" alt="El Emigrante" width="700" height="508"></li></ul></div>
+<div class="ya reveal" style="--d:2"><p>Presentan</p><ul class="marcas pri"><li><img src="logos/lasgarzas-blanco.svg" alt="Las Garzas" width="491" height="52" style="height:24px"></li><li><img src="logos/novahaus-blanco.png" alt="Nova Haus" width="700" height="95" style="height:22px"></li><li><img src="logos/ikuma-blanco.png" alt="Ikuma" width="1150" height="285" style="height:30px"></li></ul><p class="sub">Colaboran</p><ul class="marcas"><li><img src="logos/kiteclub-blanco.png" alt="Kite Club" width="597" height="600"></li><li><img src="logos/estrella-galicia.png" alt="Estrella Galicia" width="700" height="553"></li><li><img src="logos/emigrante.png" alt="El Emigrante" width="700" height="508"></li></ul></div>
 <p class="lead reveal" style="--d:2">Un día de acción real en el agua, en un escenario único y con un público que vive el deporte. Nova Haus produce todo el contenido: foto, video, dron y aftermovie.</p>
 <ul class="sp-lista reveal" style="--d:3"><li>De 200 a 300 personas en la playa</li><li>Contenido profesional para tu marca</li><li>Cupos limitados en cada nivel</li></ul>
 <div class="reveal" style="--d:3"><p class="sticker">Cierre de acuerdos: 23 de diciembre</p></div>
